@@ -1,0 +1,21 @@
+{
+  "run_id": "20260419T_sendready_bulk",
+  "model": "gemini-2.5-flash-lite",
+  "generated_at": "2026-04-19T13:25:18.555630Z",
+  "datasets": [
+    "naid_581244230",
+    "naid_581247254"
+  ],
+  "output_dir": "/home/tim/Projekte/kartei-results",
+  "records_root": "/home/tim/Projekte/kartei/data/records",
+  "raw_root": "/home/tim/Projekte/kartei/data/raw",
+  "exported_rows": 508,
+  "included_status_counts": {
+    "main_card": 508
+  },
+  "excluded_status_counts": {
+    "illegible": 20,
+    "not_card": 17
+  },
+  "warnings": []
+}
